@@ -1,0 +1,11 @@
+2026-01-03 10:15:32 INFO Application started
+2026-01-03 10:16:30 ERROR Connection timeout to database
+2026-01-03 10:17:05 ERROR Authentication failed for user admin
+2026-01-03 10:17:10 CRITICAL System cannot authenticate users
+2026-01-03 10:18:00 INFO Service restarted
+2026-01-03 10:18:30 ERROR File not found: config.txt
+2026-01-03 10:19:15 ERROR Network connection refused
+2026-01-03 10:20:00 ERROR Database query failed
+2026-01-03 10:21:00 ERROR Permission denied
+2026-01-03 10:21:30 CRITICAL Out of memory error
+2026-01-03 10:22:00 INFO Cleanup completed
